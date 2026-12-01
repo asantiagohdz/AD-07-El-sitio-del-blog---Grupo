@@ -9,6 +9,37 @@ html, body {
   height: 100%;
 }
 
+main {
+  flex: 1;
+}
+
+header {
+  background-color: #303030;
+  color: #fff;
+  padding: 15px;
+  margin: 0;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
 /* 1. Dale altura y position: relative al contenedor padre */
 .bannerContainer,
 #bannerAndButton {
@@ -62,4 +93,22 @@ html, body {
 #bannerTitle {
   font-size: 40px;
   margin: 0;
+}
+
+footer {
+  background-color: #303030;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  list-style: none;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 20px;
+  font-size: 12px;
 }
