@@ -9,27 +9,92 @@
     <link rel="stylesheet" href="./style.css">
     <script src="./script.js" defer></script>
 </head>
-
 <body>
 
-    <!-- Encabezado y menú de navegación -->
-
-    <header>
-        <h1>AjoloCoders Blog</h1>
-
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="quienes-somos.html">Quienes somos</a></li>
-                <li><a href="contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
+   <header>
+      <h1>AjoloCoders Blog</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="quienes-somos.html">Quienes somos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
     </header>
+    <main class="contenedor contenido">
+        <!--Columna principal-->
+        <article class="principal">
+        <h1>AjoloCoders</h1>
+        <p><h2>Los 5 mejores gadgets para programadores</h2></p>
 
-    <main>
+                <div class="caja-indice">
+            <h3>En este artículo</h3>
+            <ul>
+            <li>Teclado mecánico inalámbrico</li>
+            <li>Ratón ergonómico</li>
+            <li>Auriculares con cancelación activa de ruido</li>
+            <li>SSD portátil</li>
+            <li>Minicomputadora</li>
+            </ul>
+        </div>
 
+        <!-- Bloque: texto a la izquierda, imagen a la derecha -->
+        <section class="bloque">
+            <div class="bloque-texto">
+            <h2>Teclado mecánico inalambrico</h2>
+            <p>Texto de la sección 1.</p>
+            </div>
+            <div class="bloque-img">
+            <img src="" alt="Descripción de la imagen 1">
+            </div>
+        </section>
+
+        <!-- Bloque invertido: imagen a la izquierda, texto a la derecha -->
+        <section class="bloque invertido">
+            <div class="bloque-texto">
+            <h2>Ratón ergonómico</h2>
+            <p>Texto de la sección 2.</p>
+            </div>
+            <div class="bloque-img">
+            <img src="" alt="Descripción de la imagen 2">
+            </div>
+        </section>
+
+        <!-- Bloque: texto a la izquierda, imagen a la derecha -->
+        <section class="bloque">
+            <div class="bloque-texto">
+            <h2>Auriculares con cancelación activa de ruido</h2>
+            <p>Texto de la sección 3.</p>
+            </div>
+            <div class="bloque-img">
+            <img src="" alt="Descripción de la imagen 3">
+            </div>
+        </section>
+
+        <!-- Bloque invertido: imagen a la izquierda, texto a la derecha -->
+        <section class="bloque invertido">
+            <div class="bloque-texto">
+            <h2>SSD portátil</h2>
+            <p>Texto de la sección 4.</p>
+            </div>
+            <div class="bloque-img">
+            <img src="" alt="Descripción de la imagen 4">
+            </div>
+        </section>
+
+            <!-- Bloque: texto a la izquierda, imagen a la derecha -->
+        <section class="bloque">
+            <div class="bloque-texto">
+            <h2>Minicomputadora</h2>
+            <p>Texto de la sección 5.</p>
+            </div>
+            <div class="bloque-img">
+            <img src="" alt="Descripción de la imagen 5">
+            </div>
+        </section>
+
+        </article>
         <!-- Inicio de columnas del blog -->
-
         <div class="blog-columns">
 
             <!-- Inicio de columna AjoloTips -->
@@ -97,163 +162,158 @@
             <!-- Espacio para las demás columnas del equipo -->
 
         </div>
-
         <!-- Fin de columnas del blog -->
+    </main> 
+    <!-- Inicio de sección de contacto -->
+    <section id="contacto">
 
+        <!-- Banner -->
 
-        <!-- Inicio de sección de contacto -->
+        <div class="bannerContainer">
 
-        <section id="contacto">
+            <div id="bannerAndButton">
 
-            <!-- Banner -->
+                <img id="banner"
+                        src="./Pic/Bad_Template.jpg"
+                        alt="Banner de contacto">
 
-            <div class="bannerContainer">
+                <div id="colorOverlay"></div>
 
-                <div id="bannerAndButton">
+                <div id="bannerText">
 
-                    <img id="banner"
-                         src="./Pic/Bad_Template.jpg"
-                         alt="Banner de contacto">
-
-                    <div id="colorOverlay"></div>
-
-                    <div id="bannerText">
-
-                        <p id="bannerTitle">
-                            <strong>CONTÁCTANOS</strong>
-                        </p>
-
-                    </div>
+                    <p id="bannerTitle">
+                        <strong>CONTÁCTANOS</strong>
+                    </p>
 
                 </div>
 
             </div>
 
-            <!-- Contenedor principal de contacto -->
+        </div>
 
-            <div id="mainContainer">
+        <!-- Contenedor principal de contacto -->
 
-                <div id="secondContainer">
+        <div id="mainContainer">
 
-                    <div id="mapAndFormContainer">
+            <div id="secondContainer">
 
-                        <!-- Dirección y mapa -->
+                <div id="mapAndFormContainer">
 
-                        <div id="mapAndAdressContainer">
+                    <!-- Dirección y mapa -->
 
-                            <div id="adressText">
+                    <div id="mapAndAdressContainer">
 
-                                <p>
-                                    <strong>
-                                        Miguel Hidalgo y Costilla 330
-                                        Mirador, 64070 Monterrey, N.L.
-                                        <br>
-                                        Tel: +52 81 2940 6830
-                                    </strong>
-                                </p>
+                        <div id="adressText">
 
-                            </div>
-
-                            <div id="mapContainer">
-
-                                <iframe
-                                    src="https://google.com"
-                                    width="600"
-                                    height="450"
-                                    style="border:0;"
-                                    allowfullscreen
-                                    loading="lazy"
-                                    referrerpolicy="no-referrer-when-downgrade">
-                                </iframe>
-
-                            </div>
+                            <p>
+                                <strong>
+                                    Miguel Hidalgo y Costilla 330
+                                    Mirador, 64070 Monterrey, N.L.
+                                    <br>
+                                    Tel: +52 81 2940 6830
+                                </strong>
+                            </p>
 
                         </div>
 
-                        <!-- Formulario de contacto -->
+                        <div id="mapContainer">
 
-                        <div id="formContainer">
+                            <iframe
+                                src="https://google.com"
+                                width="600"
+                                height="450"
+                                style="border:0;"
+                                allowfullscreen
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
 
-                            <form id="contactForm">
+                        </div>
 
-                                <div id="inputsContainer">
+                    </div>
 
-                                    <h1>Introduce tus datos</h1>
+                    <!-- Formulario de contacto -->
 
-                                    <div class="bothInputsContainer">
+                    <div id="formContainer">
 
-                                        <div class="inputContainer">
-                                            <input
-                                                placeholder="Nombre"
-                                                class="inputsForm"
-                                                id="nameInput"
-                                                type="text"
-                                                name="nameInput">
-                                        </div>
+                        <form id="contactForm">
 
-                                        <div class="inputContainer">
-                                            <input
-                                                placeholder="Correo"
-                                                class="inputsForm"
-                                                id="emailInput"
-                                                type="email"
-                                                name="emailInput">
-                                        </div>
+                            <div id="inputsContainer">
 
-                                    </div>
+                                <h1>Introduce tus datos</h1>
 
-                                    <div class="bothInputsContainer">
+                                <div class="bothInputsContainer">
 
-                                        <div class="inputContainer">
-                                            <input
-                                                placeholder="Teléfono"
-                                                class="inputsForm"
-                                                id="phoneInput"
-                                                type="tel"
-                                                name="phoneInput">
-                                        </div>
-
-                                        <div class="inputContainer">
-                                            <input
-                                                placeholder="Empresa/Giro"
-                                                class="inputsForm"
-                                                id="enterprizeInput"
-                                                type="text"
-                                                name="enterprizeInput">
-                                        </div>
-
+                                    <div class="inputContainer">
+                                        <input
+                                            placeholder="Nombre"
+                                            class="inputsForm"
+                                            id="nameInput"
+                                            type="text"
+                                            name="nameInput">
                                     </div>
 
                                     <div class="inputContainer">
                                         <input
-                                            placeholder="Asunto"
+                                            placeholder="Correo"
                                             class="inputsForm"
-                                            id="subjectInput"
-                                            type="text"
-                                            name="subjectInput">
+                                            id="emailInput"
+                                            type="email"
+                                            name="emailInput">
                                     </div>
-
-                                    <div class="inputContainer">
-
-                                        <textarea
-                                            id="messageInput"
-                                            class="inputsForm"
-                                            rows="4"
-                                            cols="50"
-                                            placeholder="Mensaje"
-                                            name="messageInput"></textarea>
-
-                                    </div>
-
-                                    <button type="submit" id="login-button">
-                                        ENVIAR MENSAJE
-                                    </button>
 
                                 </div>
 
-                            </form>
+                                <div class="bothInputsContainer">
 
-                        </div>
+                                    <div class="inputContainer">
+                                        <input
+                                            placeholder="Teléfono"
+                                            class="inputsForm"
+                                            id="phoneInput"
+                                            type="tel"
+                                            name="phoneInput">
+                                    </div>
+
+                                    <div class="inputContainer">
+                                        <input
+                                            placeholder="Empresa/Giro"
+                                            class="inputsForm"
+                                            id="enterprizeInput"
+                                            type="text"
+                                            name="enterprizeInput">
+                                    </div>
+
+                                </div>
+
+                                <div class="inputContainer">
+                                    <input
+                                        placeholder="Asunto"
+                                        class="inputsForm"
+                                        id="subjectInput"
+                                        type="text"
+                                        name="subjectInput">
+                                </div>
+
+                                <div class="inputContainer">
+
+                                    <textarea
+                                        id="messageInput"
+                                        class="inputsForm"
+                                        rows="4"
+                                        cols="50"
+                                        placeholder="Mensaje"
+                                        name="messageInput"></textarea>
+
+                                </div>
+
+                                <button type="submit" id="login-button">
+                                    ENVIAR MENSAJE
+                                </button>
+
+                            </div>
+
+                        </form>
 
                     </div>
 
@@ -261,14 +321,11 @@
 
             </div>
 
-        </section>
+        </div>
 
-        <!-- Fin de sección de contacto -->
-
-    </main>
-
+    </section>
+    <!-- Fin de sección de contacto -->    
     <!-- Footer del equipo -->
-
     <footer>
 
         <h3>AjoloCoders</h3>
@@ -288,13 +345,11 @@
         <p>Contacto: ajolocoders@gmail.com</p>
 
     </footer>
-
+    <!-- Footer del equipo -->
     <script
         src="https://replit.com/public/js/replit-badge-v2.js"
         theme="dark"
         position="bottom-right">
     </script>
-
 </body>
-
 </html>

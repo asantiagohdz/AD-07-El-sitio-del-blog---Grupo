@@ -46,6 +46,12 @@ nav ul li a:hover {
     text-decoration: underline;
 }
 
+.contenedor {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
 
 /* CONTENEDOR DE COLUMNAS DEL BLOG */
 
@@ -55,7 +61,6 @@ nav ul li a:hover {
     align-items: flex-start;
     gap: 20px;
     padding: 20px;
-    width: 100%;
 }
 
 
