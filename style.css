@@ -1,5 +1,65 @@
-html {
-    height: 100%;
-    width: 100%;
-  }
-  
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* 1. Dale altura y position: relative al contenedor padre */
+.bannerContainer,
+#bannerAndButton {
+  position: relative;
+  width: 100%;
+  height: 300px; /* Ajusta esta altura a tu gusto (ej. 250px, 350px, 40vh) */
+  overflow: hidden;
+  display: block; /* Cambiado de inline-block a block para ocupar el 100% */
+}
+
+#banner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+#colorOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(
+    180deg,
+    rgba(0, 13, 63, 0.8) 0%,
+    rgba(50, 59, 98, 0.66) 100%
+  );
+  pointer-events: none;
+}
+
+/* 2. Agrega top: 50% y left: 50% para centrar el texto */
+#bannerText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  gap: 20px;
+  font-size: 28px;
+  width: 100%;
+  text-align: center;
+}
+
+#bannerTitle {
+  font-size: 40px;
+  margin: 0;
+}
