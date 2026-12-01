@@ -49,3 +49,78 @@ header {
   nav ul li a:hover {
     text-decoration: underline;
   }
+
+/* Inicio de estilos AjoloTips */
+
+.ajolotips {
+    background-color:#fff0f5;
+    padding: 20px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 380px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #583044;
+}
+
+.ajolotips h2 {
+    color: #94365f;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.ajolo-subtitulo {
+    text-align: center;
+    font-style: italic;
+    color: #94365f;
+}
+
+.ajolo-imagen {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.ajolo-tarjeta {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ajolo-tarjeta h3 {
+    color: #94365f;
+    margin-top: 0;
+}
+
+.ajolo-tarjeta p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#ajolo-boton {
+    background-color: #c75b87;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#ajolo-boton:hover {
+    background-color: #94365f;
+    transform: scale(1.03);
+}
+
+.ajolo-despedida {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* Fin de estilos AjoloTips */
