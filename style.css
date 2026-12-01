@@ -4,9 +4,22 @@ html {
   }
   
 
-  footer {
-    background-color: gray;
+main {
+    flex: 1;
+}
+footer ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+    font-size: 12px;
+}
+footer {
+    background-color: #303030;
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
+    list-style: none;
 }
