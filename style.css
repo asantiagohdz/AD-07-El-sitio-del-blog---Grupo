@@ -1,114 +1,212 @@
+
+/* ESTILOS GENERALES */
+
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 html, body {
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  height: 100%;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
 }
 
 main {
-  flex: 1;
+    flex: 1;
 }
 
+
+/* ENCABEZADO Y NAVEGACIÓN */
+
 header {
-  background-color: #303030;
-  color: #fff;
-  padding: 15px;
-  margin: 0;
+    background-color: #303030;
+    color: #fff;
+    padding: 15px;
+    margin: 0;
 }
 
 nav ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
 }
 
 nav ul li {
-  display: inline-block;
-  margin-right: 20px;
+    display: inline-block;
+    margin-right: 20px;
 }
 
 nav ul li a {
-  color: #fff;
-  text-decoration: none;
+    color: #fff;
+    text-decoration: none;
 }
 
 nav ul li a:hover {
-  text-decoration: underline;
+    text-decoration: underline;
 }
 
-/* 1. Dale altura y position: relative al contenedor padre */
+
+/* CONTENEDOR DE COLUMNAS DEL BLOG */
+
+.blog-columns {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+
+/* INICIO DE ESTILOS AJOLOTIPS */
+
+.ajolotips {
+    background-color: #fff0f5;
+    padding: 20px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 380px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #583044;
+}
+
+.ajolotips h2 {
+    color: #94365f;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.ajolo-subtitulo {
+    text-align: center;
+    font-style: italic;
+    color: #94365f;
+}
+
+.ajolo-imagen {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.ajolo-tarjeta {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ajolo-tarjeta h3 {
+    color: #94365f;
+    margin-top: 0;
+}
+
+.ajolo-tarjeta p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#ajolo-boton {
+    background-color: #c75b87;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#ajolo-boton:hover {
+    background-color: #94365f;
+    transform: scale(1.03);
+}
+
+.ajolo-despedida {
+    text-align: center;
+    font-size: 12px;
+    font-style: italic;
+}
+
+/* FIN DE ESTILOS AJOLOTIPS */
+
+
+/* BANNER DE CONTACTO */
+
 .bannerContainer,
 #bannerAndButton {
-  position: relative;
-  width: 100%;
-  height: 300px; /* Ajusta esta altura a tu gusto (ej. 250px, 350px, 40vh) */
-  overflow: hidden;
-  display: block; /* Cambiado de inline-block a block para ocupar el 100% */
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    display: block;
 }
 
 #banner {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.9;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
 }
 
 #colorOverlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-image: linear-gradient(
-    180deg,
-    rgba(0, 13, 63, 0.8) 0%,
-    rgba(50, 59, 98, 0.66) 100%
-  );
-  pointer-events: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(
+        180deg,
+        rgba(0, 13, 63, 0.8) 0%,
+        rgba(50, 59, 98, 0.66) 100%
+    );
+    pointer-events: none;
 }
 
-/* 2. Agrega top: 50% y left: 50% para centrar el texto */
 #bannerText {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  color: white;
-  gap: 20px;
-  font-size: 28px;
-  width: 100%;
-  text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    gap: 20px;
+    font-size: 28px;
+    width: 100%;
+    text-align: center;
 }
 
 #bannerTitle {
-  font-size: 40px;
-  margin: 0;
+    font-size: 40px;
+    margin: 0;
 }
 
+
+/* FOOTER */
+
 footer {
-  background-color: #303030;
-  color: white;
-  text-align: center;
-  padding: 25px;
-  list-style: none;
+    background-color: #303030;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    list-style: none;
 }
 
 footer ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px 20px;
-  font-size: 12px;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
+    font-size: 12px;
 }
