@@ -182,6 +182,11 @@ nav ul li a:hover {
      font-weight: 700;
 }
 
+.SSD {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
 .Mini {
     font-family: Georgia;
      font-weight: 700;
@@ -205,6 +210,11 @@ nav ul li a:hover {
 }
 
 .Ajolote-compu  {
+    width: 300x;
+    height: 300px;
+}
+
+.Ajolote-ssd  {
     width: 300x;
     height: 300px;
 }
