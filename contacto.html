@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - El Sitio del Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+
+  <!-- Menú de navegación  -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Banner -->
+    <section class="bannerContainer" id="bannerAndButton">
+      <img id="banner" src="Pic/banner2.jpg" alt="Banner de Contacto">
+      <div id="colorOverlay"></div>
+      <div id="bannerText">
+        <h1 id="bannerTitle">Contáctanos</h1>
+        <p>¿Tienes dudas o sugerencias para el blog? Escríbenos.</p>
+      </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section class="contactoContainer">
+      <h2>Envíanos un mensaje</h2>
+      <form class="contactoForm" action="#" method="POST">
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+
+        <label for="asunto">Asunto:</label>
+        <input type="text" id="asunto" name="asunto" placeholder="Motivo del mensaje" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+        <button type="submit" class="btnEnviar">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <ul>
+      <li>&copy; 2026 El Sitio del Blog - Grupo</li>
+      <li>Todos los derechos reservados</li>
+    </ul>
+  </footer>
+
+</body>
+</html>
