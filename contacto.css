@@ -17,7 +17,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 60%; /* Controla la altura visible de la imagen */
+  object-position: center 90%; /* Controla la altura visible de la imagen */
   opacity: 0.9;
 }
 
@@ -29,8 +29,8 @@
   height: 100%;
   background-image: linear-gradient(
     180deg,
-    rgba(0, 13, 63, 0.8) 0%,
-    rgba(50, 59, 98, 0.66) 100%
+    rgba(131, 24, 67, 0.85) 0%,
+    rgba(190, 24, 93, 0.7) 100%
   );
   pointer-events: none;
 }
@@ -47,6 +47,8 @@
   gap: 20px;
   font-size: 28px;
   width: 100%;
+  padding: 0 20px; /* Evita que el texto toque los bordes en celular */
+  box-sizing: border-box;
   text-align: center;
 }
 
@@ -62,17 +64,20 @@
   max-width: 600px;
   width: 90%;
   margin: 40px auto;
-  padding: 30px;
-  background-color: #f9f9f9;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  padding: 35px;
+  background-color: #ffffff; /* Blanco puro para destacar mejor sobre el fondo rosa */
+  border: 1px solid #f0d6e4; /* Borde sutil acorde al fondo */
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(131, 24, 67, 0.08); /* Sombra suave con tinte vino */
+  box-sizing: border-box;
 }
 
 .contactoContainer h2 {
   text-align: center;
   margin-top: 0;
-  margin-bottom: 20px;
-  color: #303030;
+  margin-bottom: 24px;
+  color: #831843; /* Tono vino oscuro exacto del banner */
+  font-size: 26px;
 }
 
 .contactoForm {
@@ -84,38 +89,64 @@
 .contactoForm label {
   display: block;
   font-weight: bold;
-  color: #303030;
-  margin-top: 5px;
+  color: #4a1d33; /* Tono oscuro con subtono ciruela */
+  margin-top: 4px;
+  font-size: 15px;
 }
 
 .contactoForm input,
 .contactoForm textarea {
   display: block;
   width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+  padding: 11px 14px;
+  background-color: #fdf9fb; /* Fondo rosado casi blanco para resaltar sobre la tarjeta */
+  border: 1px solid #e2cdd7;
+  border-radius: 6px;
   font-family: inherit;
-  font-size: 16px;
+  font-size: 15px;
+  color: #3b1a2a;
+  box-sizing: border-box; /* Evita que los inputs se salgan de la tarjeta */
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Color de los textos de ejemplo (placeholders) */
+.contactoForm input::placeholder,
+.contactoForm textarea::placeholder {
+  color: #9c828e;
+}
+
+/* Efecto al hacer clic dentro de cada campo */
+.contactoForm input:focus,
+.contactoForm textarea:focus {
+  outline: none;
+  background-color: #ffffff; /* Se vuelve blanco puro al escribir */
+  border-color: #9d174d;
+  box-shadow: 0 0 0 3px rgba(157, 23, 77, 0.15);
 }
 
 .contactoForm textarea {
   resize: vertical;
+  min-height: 110px;
 }
 
 .btnEnviar {
-  background-color: #000d3f;
+  background-color: #9d174d;
   color: white;
   border: none;
-  padding: 12px 20px;
+  padding: 13px 20px;
   font-size: 16px;
   font-weight: bold;
-  border-radius: 5px;
+  border-radius: 6px;
   cursor: pointer;
-  margin-top: 10px;
+  margin-top: 12px;
   width: 100%;
+  transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
 .btnEnviar:hover {
-  background-color: #323b62;
+  background-color: #be185d;
+}
+
+.btnEnviar:active {
+  transform: scale(0.99); /* Pequeño efecto de clic */
 }
