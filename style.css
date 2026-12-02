@@ -3,7 +3,7 @@
 
 /* Color del fondo de inicio */
 body {
-        background-color: #F26CB0; 
+        background-color: #f1cee0; 
     }
 
 * {
@@ -15,6 +15,12 @@ html, body {
     padding: 0;
     width: 100%;
     height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
 main {
@@ -29,8 +35,12 @@ header {
     color: #fff;
     padding: 15px;
     margin: 0;
+    display: flex;
+    align-items: center;
 }
-
+nav {
+    margin-left: 24px;
+}
 nav ul {
     list-style-type: none;
     margin: 0;
