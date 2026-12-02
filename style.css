@@ -1,6 +1,11 @@
 
 /* ESTILOS GENERALES */
 
+/* Color del fondo de inicio */
+body {
+        background-color: #f1cee0; 
+    }
+
 * {
     box-sizing: border-box;
 }
@@ -148,6 +153,58 @@ nav ul li a:hover {
 }
 
 /* FIN DE ESTILOS AJOLOTIPS */
+
+
+/* TIPOGRAFIA DE PAGINA DE INICIO */
+ 
+.AjoloCoders {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
+.Teclado {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
+.Ratonn {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
+.Auriculares {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
+.Mini {
+    font-family: Georgia;
+     font-weight: 700;
+}
+
+/* TAMAÑO DE IMAGENES DE INICIO */
+
+.ajolote-teclado{
+    width: 350px;
+    height: 350px;
+}
+
+.Ajolote-ratón{
+    width: 280px;
+    height: 280px;
+}
+
+.Auriculares-ajolote {
+    width: 280px;
+    height: 280px;
+}
+
+.Ajolote-compu  {
+    width: 300x;
+    height: 300px;
+}
+
+/* FIN TAMAÑO DE IMAGENES DE INICIO */
 
 /* BANNER DE CONTACTO */
 
