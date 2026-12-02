@@ -67,6 +67,11 @@ nav ul li a:hover {
     margin: 0 auto;
     padding: 20px;
 }
+.quienes-somos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
 
 /* CONTENEDOR DE COLUMNAS DEL BLOG */
 
@@ -205,61 +210,6 @@ nav ul li a:hover {
 }
 
 /* FIN TAMAÑO DE IMAGENES DE INICIO */
-
-/* BANNER DE CONTACTO */
-
-.bannerContainer,
-#bannerAndButton {
-    position: relative;
-    width: 100%;
-    height: 300px;
-    overflow: hidden;
-    display: block;
-}
-
-#banner {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0.9;
-}
-
-#colorOverlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-image: linear-gradient(
-        180deg,
-        rgba(0, 13, 63, 0.8) 0%,
-        rgba(50, 59, 98, 0.66) 100%
-    );
-    pointer-events: none;
-}
-
-#bannerText {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: white;
-    gap: 20px;
-    font-size: 28px;
-    width: 100%;
-    text-align: center;
-}
-
-#bannerTitle {
-    font-size: 40px;
-    margin: 0;
-}
 
 
 /* FOOTER */
