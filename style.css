@@ -161,35 +161,14 @@ nav ul li a:hover {
 
 
 /* TIPOGRAFIA DE PAGINA DE INICIO */
- 
-.AjoloCoders {
-    font-family: Georgia;
-     font-weight: 700;
-}
 
-.Teclado {
-    font-family: Georgia;
-     font-weight: 700;
-}
-
-.Ratonn {
-    font-family: Georgia;
-     font-weight: 700;
-}
-
-.Auriculares {
-    font-family: Georgia;
-     font-weight: 700;
-}
-
-.SSD {
-    font-family: Georgia;
-     font-weight: 700;
-}
-
+.AjoloCoders,
+.Teclado,
+.Ratonn,
+.Auriculares,
+.SSD,
 .Mini {
-    font-family: Georgia;
-     font-weight: 700;
+    font-weight: 700;
 }
 
 /* TAMAÑO DE IMAGENES DE INICIO */
