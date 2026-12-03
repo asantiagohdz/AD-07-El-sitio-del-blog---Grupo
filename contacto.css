@@ -150,3 +150,9 @@
 .btnEnviar:active {
   transform: scale(0.99); /* Pequeño efecto de clic */
 }
+
+#liveAlertPlaceholder {
+  position: fixed;
+    width: 100%;
+    bottom: 0;
+}
