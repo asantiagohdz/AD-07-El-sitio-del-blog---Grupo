@@ -1,4 +1,5 @@
 
+            
 <!DOCTYPE html>
 <html lang="es">
 
@@ -8,7 +9,6 @@
     <title>Quienes somos</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
 </head>
 
 <body>
@@ -34,8 +34,8 @@
     </nav>
 </header>
 
-   <main class="quienes-somos">
-
+   <div class="container mt-4">
+    <main class="quienes-somos">
         <!-- PRESENTACIÓN -->
         <section class="hero">
             <div class="hero-content">
@@ -58,9 +58,14 @@
 
             </div>
 
-            <div class="hero-image">
-                <img src="Pic/ajolocoder.jpeg" alt="Mascota de AjoloCoders">
             </div>
+
+    <div class="hero-image mt-4 d-flex justify-content-center">
+    <img src="Pic/ajolocoder.jpeg"
+         class="img-fluid rounded shadow"
+         alt="Mascota de AjoloCoders"
+         style="max-width: 400px;">
+</div>
         </section>
 
 
@@ -87,33 +92,56 @@
         </section>
 
 
-        <!-- MISIÓN Y VISIÓN -->
-        <section class="mision-vision">
+        
+<!-- MISIÓN Y VISIÓN -->
+<section class="py-4">
+    <div class="row g-4 justify-content-center">
 
+        <div class="col-12 col-md-4">
+            <article class="card h-100 text-center shadow-sm">
+                <div class="card-body p-4">
             <article class="card">
                 <h2 class="fw-bold text-primary">
                     Nuestra misión
                 </h2>
 
-                <p>
-                    Crear artículos originales que conecten con la comunidad
-                    desarrolladora mediante el humor, la creatividad y la
-                    cultura tecnológica.
-                </p>
-            </article>
+                    <h2 class="card-title" style="color: #26438E;">
+                        Nuestra misión
+                    </h2>
 
+                    <p class="card-text text-dark">
+                        Crear artículos originales que conecten con la comunidad
+                        desarrolladora mediante el humor, la creatividad y la
+                        cultura tecnológica.
+                    </p>
+
+                </div>
+            </article>
+        </div>
+
+        <div class="col-12 col-md-4">
+            <article class="card h-100 text-center shadow-sm">
+                <div class="card-body p-4">
             <article class="card">
                 <h2 class="fw-bold text-primary">
                     Nuestra visión</h2>
 
-                <p>
-                    Convertirnos en una marca reconocida por representar
-                    la personalidad y el estilo de vida de quienes hacen
-                    de la programación su mundo.
-                </p>
-            </article>
+                    <h2 class="card-title" style="color: #26438E;">
+                        Nuestra visión
+                    </h2>
 
-        </section>
+                    <p class="card-text text-dark">
+                        Convertirnos en una marca reconocida por representar
+                        la personalidad y el estilo de vida de quienes hacen
+                        de la programación su mundo.
+                    </p>
+
+                </div>
+            </article>
+        </div>
+
+    </div>
+</section>
 
 
         <!-- PRODUCTOS -->
@@ -182,7 +210,7 @@
         </section>
 
     </main>
-
+</div>
     <!-- Footer del equipo -->
     <footer class="bg-dark text-white mt-5 py-4">
 
@@ -206,3 +234,9 @@
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </body>
 </html>
+
+
+    
+
+
+       
